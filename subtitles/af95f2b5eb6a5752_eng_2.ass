@@ -1,0 +1,265 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.53,0:00:23.67,Main,Loli,0,0,0,,Got it! Cracked the analog signal!
+Dialogue: 0,0:00:24.05,0:00:26.40,Main,Loli,0,0,0,,Now we can track his position.
+Dialogue: 0,0:00:26.40,0:00:29.35,Main,Wang Nuonuo,0,0,0,,Even if we find the creep, \Nwhat are you planning to do?
+Dialogue: 0,0:00:29.70,0:00:32.02,Main,Loli,0,0,0,,I'm going to expose \Nhim and teach him a lesson!
+Dialogue: 0,0:00:32.02,0:00:33.41,Main,Da Xiong,0,0,0,,Huh? What creep?
+Dialogue: 0,0:00:33.41,0:00:36.05,Main,Loli,0,0,0,,There's a stalker that's \Nbeen harassing Nuonuo.
+Dialogue: 0,0:00:35.39,0:00:36.69,Main - Top,Wang Nuonuo,0,0,0,,It's fine. Let's not talk about it.
+Dialogue: 0,0:00:36.92,0:00:40.73,Main,Da Xiong,0,0,0,,Oh? Who's so shameless to go after \Nour beautiful Nuonuo? Tell me!
+Dialogue: 0,0:00:41.10,0:00:44.65,Main,Wang Nuonuo,0,0,0,,Loli, if Da Xiong finds out, \Nthe whole lab will know!
+Dialogue: 0,0:00:44.65,0:00:45.91,Main,Loli,0,0,0,,Found him!
+Dialogue: 0,0:00:47.22,0:00:50.90,Main,Loli,0,0,0,,Look. This is his position. He's...
+Dialogue: 0,0:00:54.96,0:00:56.34,Main,Loli,0,0,0,,Right behind us?!
+Dialogue: 0,0:02:46.00,0:02:49.30,Main,Luo Tong,0,0,0,,The only ones coming with me are those \Nwho experienced the attack last night.
+Dialogue: 0,0:02:49.30,0:02:50.94,Main,Luo Tong,0,0,0,,They're my trusted core staff.
+Dialogue: 0,0:02:51.82,0:02:54.33,Main,Luo Tong,0,0,0,,Excellent! Ghostblade can keep a secret.
+Dialogue: 0,0:02:54.33,0:02:57.33,Main,Luo Tong,0,0,0,,We'll have nothing to \Nworry about if we bring him along.
+Dialogue: 0,0:02:59.03,0:03:00.80,Main,Rock,0,0,0,,That's exactly my intention.
+Dialogue: 0,0:03:01.37,0:03:03.71,Main,Luo Tong,0,0,0,,Thanks for your help again, Ghostblade.
+Dialogue: 0,0:03:03.71,0:03:05.21,Main,Zac,0,0,0,,Are we heading out?
+Dialogue: 0,0:03:07.36,0:03:09.26,Main,Zac,0,0,0,,I just got notified by the Commission.
+Dialogue: 0,0:03:09.26,0:03:10.88,Main,Zac,0,0,0,,Looks like I just made it.
+Dialogue: 0,0:03:11.67,0:03:13.55,Main,Rock,0,0,0,,What'd they notify you for?
+Dialogue: 0,0:03:13.97,0:03:18.64,Main,Zac,0,0,0,,To assign our hero to escort \Nthis mission, of course.
+Dialogue: 0,0:03:20.64,0:03:24.75,Main,Zac,0,0,0,,Exploring uncharted territory \Nis just the job for Little Johnny
+Dialogue: 0,0:03:24.75,0:03:26.43,Main,Zac,0,0,0,,and his power to control living creatures.
+Dialogue: 0,0:03:26.43,0:03:29.74,Main,Luo Tong,0,0,0,,Oh, I see. Welcome.
+Dialogue: 0,0:03:33.23,0:03:34.32,Main,Little Johnny,0,0,0,,Hi there, Ghostblade.
+Dialogue: 0,0:03:35.56,0:03:39.39,Italics,Ghostblade,0,0,0,,He... is the hero I want to see the least.
+Dialogue: 0,0:03:40.16,0:03:44.00,Main,Little Johnny,0,0,0,,Look, Ghostblade. This is my son, Big Johnny!
+Dialogue: 0,0:03:44.49,0:03:46.37,Italics,Ghostblade,0,0,0,,I don't like people who are overly familiar.
+Dialogue: 0,0:03:46.37,0:03:48.33,Italics,Ghostblade,0,0,0,,They're overly warm, \Nlike a slow cooker,
+Dialogue: 0,0:03:48.33,0:03:50.59,Italics,Ghostblade,0,0,0,,except their warmth stops at the surface.
+Dialogue: 0,0:03:50.59,0:03:53.20,Main,Little Johnny,0,0,0,,I didn't expect you to like \Nthese white grace flowers too.
+Dialogue: 0,0:03:53.20,0:03:55.14,Main,Little Johnny,0,0,0,,I grew up with a lot of these outside my house!
+Dialogue: 0,0:03:55.48,0:03:57.55,Main,Little Johnny,0,0,0,,Big Johnny used to chew \Non them all the time.
+Dialogue: 0,0:03:57.55,0:03:59.01,Main,Little Johnny,0,0,0,,I'd chase him down and smack his bum.
+Dialogue: 0,0:04:00.29,0:04:02.78,Main,Little Johnny,0,0,0,,He may be my son, but it's not \Nlike he's my biological son.
+Dialogue: 0,0:04:02.78,0:04:05.51,Main,Little Johnny,0,0,0,,That's why his personality isn't \Nquite like mine. He's so naughty.
+Dialogue: 0,0:04:06.36,0:04:08.07,Italics,Ghostblade,0,0,0,,I could tell without your saying anything.
+Dialogue: 0,0:04:10.64,0:04:14.19,Main,Little Johnny,0,0,0,,Do you have any parenting \Nadvice you could give me?
+Dialogue: 0,0:04:14.19,0:04:17.83,Main,Little Johnny,0,0,0,,If it's inconvenient for you to talk, \Nwe can add each other on FOMO.
+Dialogue: 0,0:04:18.33,0:04:21.29,Main,Little Johnny,0,0,0,,I remember sitting in the car \Nwith my dad, just like this.
+Dialogue: 0,0:04:21.29,0:04:23.75,Main,Little Johnny,0,0,0,,We were moving, on our way \Nto build our new home.
+Dialogue: 0,0:04:23.75,0:04:26.27,Main,Little Johnny,0,0,0,,Big Johnny wasn't used to \Nthe new environment yet,
+Dialogue: 0,0:04:26.27,0:04:28.30,Main,Little Johnny,0,0,0,,and kept fighting\Nwith the local kids.
+Dialogue: 0,0:04:28.30,0:04:29.75,Main,Little Johnny,0,0,0,,He almost caused a huge mess.
+Dialogue: 0,0:04:32.40,0:04:35.19,Main,Little Johnny,0,0,0,,I actually haven't reminisced \Non the past in a long time.
+Dialogue: 0,0:04:35.93,0:04:41.03,Main,Little Johnny,0,0,0,,I don't know why, but every time I see you, \NGhostblade, you make me think of the past.
+Dialogue: 0,0:04:41.03,0:04:45.77,Italics,Ghostblade,0,0,0,,I just wish the loud whistling of the wind \Nwould carry away your noisy ramblings.
+Dialogue: 0,0:04:44.37,0:04:45.77,Main - Top,Little Johnny,0,0,0,,I get it!
+Dialogue: 0,0:04:45.77,0:04:47.27,Main,Little Johnny,0,0,0,,You're opening the window to tell me...
+Dialogue: 0,0:04:47.27,0:04:50.27,Main,Little Johnny,0,0,0,,to let the past be gone with \Nthe wind! Isn't that right?
+Dialogue: 0,0:05:24.78,0:05:28.76,Main,Little Johnny,0,0,0,,I didn't think someone of your age would \Nalso be interested in Lucky Cyan's music!
+Dialogue: 0,0:05:30.99,0:05:35.37,Main,Little Johnny,0,0,0,,Of those who like this song, nine out of ten \Npeople have some deep, emotional backstory.
+Dialogue: 0,0:05:35.37,0:05:37.24,Main,Little Johnny,0,0,0,,Why don't you tell me about yours?
+Dialogue: 0,0:05:37.24,0:05:40.72,Main,Little Johnny,0,0,0,,Oh, sorry, sorry! \NI forgot you couldn't talk.
+Dialogue: 0,0:05:40.72,0:05:42.95,Main,Little Johnny,0,0,0,,How about I guess, \Nand you nod if I guess correctly?
+Dialogue: 0,0:05:44.01,0:05:48.62,Main,Little Johnny,0,0,0,,I also really like this song! \NThis is Cyan's most popular song!
+Dialogue: 0,0:05:48.62,0:05:51.38,Main,Little Johnny,0,0,0,,Wow! You've even got this song in here!
+Dialogue: 0,0:05:52.11,0:05:55.01,Main,Little Johnny,0,0,0,,Oh, I'm actually really close with Cyan.
+Dialogue: 0,0:05:55.01,0:05:56.37,Main,Little Johnny,0,0,0,,Maybe I could introduce you to her!
+Dialogue: 0,0:05:56.37,0:06:00.97,Italics,Ghostblade,0,0,0,,I never would've expected that the first \Ntime I would want to speak in years
+Dialogue: 0,0:06:00.97,0:06:03.36,Italics,Ghostblade,0,0,0,,would be to swear blue and green at someone.
+Dialogue: 0,0:06:33.85,0:06:35.21,Main,Loli,0,0,0,,Get out of the car, now!
+Dialogue: 0,0:06:51.41,0:06:52.98,Main,Liu Zhen,0,0,0,,I'm waiting for the test results.
+Dialogue: 0,0:06:54.37,0:06:56.43,Main,Liu Zhen,0,0,0,,Okay. I got it.
+Dialogue: 0,0:06:57.29,0:06:59.47,Main,Liu Zhen,0,0,0,,Everything appears to be going smoothly so far.
+Dialogue: 0,0:06:59.47,0:07:01.39,Main,Liu Zhen,0,0,0,,If everything is going as we expect,
+Dialogue: 0,0:07:01.39,0:07:03.53,Main,Liu Zhen,0,0,0,,then he should be swallowed by Fear by now.
+Dialogue: 0,0:07:06.39,0:07:08.88,Main,Liu Zhen,0,0,0,,I know. Rest assured.
+Dialogue: 0,0:07:09.54,0:07:11.46,Main,Liu Zhen,0,0,0,,I've got the rest of the \Nexperiments all planned out.
+Dialogue: 0,0:08:00.96,0:08:03.34,Main,Luo Tong,0,0,0,,First, I have to scold Loli.
+Dialogue: 0,0:08:03.34,0:08:05.18,Main,Luo Tong,0,0,0,,You acted too impulsively.
+Dialogue: 0,0:08:05.18,0:08:06.80,Main,Loli,0,0,0,,I was just punishing crime for justice!
+Dialogue: 0,0:08:06.80,0:08:09.89,Main,Loli,0,0,0,,Who'd've known Ghostblade was the creep \Nstalking Nuonuo all this time?!
+Dialogue: 0,0:08:10.16,0:08:11.85,Italics,Ghostblade,0,0,0,,What?! "Creep"?!
+Dialogue: 0,0:08:12.19,0:08:13.89,Main,Little Johnny,0,0,0,,Ghostblade, you...
+Dialogue: 0,0:08:14.65,0:08:17.90,Main,Luo Tong,0,0,0,,Wang Nuonuo, is it true \Nwhat Loli is saying?
+Dialogue: 0,0:08:22.25,0:08:24.02,Main,Loli,0,0,0,,He's been stalking her \Nfor some time now!
+Dialogue: 0,0:08:24.02,0:08:26.28,Main,Loli,0,0,0,,And he even made phone calls to harass her!
+Dialogue: 0,0:08:26.70,0:08:29.62,Main,Luo Tong,0,0,0,,Ghostblade, is what they're saying true?
+Dialogue: 0,0:08:32.70,0:08:35.06,Italics,Ghostblade,0,0,0,,I don't want to lie in front of Nuonuo.
+Dialogue: 0,0:08:35.98,0:08:38.28,Main,Loli,0,0,0,,See, Dad? I wasn't making it up!
+Dialogue: 0,0:08:38.28,0:08:40.67,Main,Little Johnny,0,0,0,,Ghostblade, why would you do that?
+Dialogue: 0,0:08:41.58,0:08:43.43,Italics,Wang Nuonuo,0,0,0,,Why would he be...
+Dialogue: 0,0:08:44.17,0:08:45.55,Main,Little Johnny,0,0,0,,Oh! No wonder!
+Dialogue: 0,0:08:46.01,0:08:49.35,Main,Little Johnny,0,0,0,,That explains the look of deep thought in his\Neyes while we discussed emotional problems!
+Dialogue: 0,0:08:50.10,0:08:54.89,Italics,Ghostblade,0,0,0,,We didn't discuss anything! \NThat was a look of anger. Anger!
+Dialogue: 0,0:08:54.89,0:08:59.23,Main,Little Johnny,0,0,0,,When we got deep into it, he even \Nplayed Lucky Cyan's "My Color"!
+Dialogue: 0,0:08:59.63,0:09:02.30,Main,Loli,0,0,0,,Isn't that Nuonuo's favorite song?
+Dialogue: 0,0:09:04.19,0:09:07.96,Main,Little Johnny,0,0,0,,Do you think he's been secretly noting \Ndown Nuonuo's hobbies and preferences?
+Dialogue: 0,0:09:07.96,0:09:10.00,Main,Loli,0,0,0,,You're right! That's very likely!
+Dialogue: 0,0:09:10.00,0:09:11.87,Main,Loli,0,0,0,,What other potential clues can you think of?
+Dialogue: 0,0:09:12.98,0:09:15.04,Main,Little Johnny,0,0,0,,He has a white grace flower in his car!
+Dialogue: 0,0:09:15.04,0:09:16.96,Main,Loli,0,0,0,,Hey! That's also Nuonuo's favorite flower!
+Dialogue: 0,0:09:18.18,0:09:20.00,Main,Little Johnny,0,0,0,,Why do you think he's doing all this?!
+Dialogue: 0,0:09:20.31,0:09:24.80,Main,Loli,0,0,0,,He's probably doing all this to \Nimmerse himself in Nuonuo's life!
+Dialogue: 0,0:09:25.12,0:09:28.76,Italics,Ghostblade,0,0,0,,I really can't let Nuonuo get too \Nclose to this frightening girl.
+Dialogue: 0,0:09:29.47,0:09:30.89,Main,Luo Tong,0,0,0,,All right, all right.
+Dialogue: 0,0:09:31.28,0:09:33.17,Main,Luo Tong,0,0,0,,You two kids should settle \Ndown for a minute.
+Dialogue: 0,0:09:35.66,0:09:37.85,Main,Luo Tong,0,0,0,,Ghostblade, come with me.
+Dialogue: 0,0:09:42.67,0:09:45.36,Main,Da Xiong,0,0,0,,Loli, Nuonuo, come give me a hand with this.
+Dialogue: 0,0:09:45.69,0:09:46.73,Main,Loli,0,0,0,,Coming!
+Dialogue: 0,0:09:50.55,0:09:52.53,Main,Luo Tong,0,0,0,,So, uh, Ghostblade...
+Dialogue: 0,0:09:53.28,0:09:56.14,Main,Luo Tong,0,0,0,,I've always respected you as a hero.
+Dialogue: 0,0:09:56.80,0:10:01.38,Main,Luo Tong,0,0,0,,I also understand how you feel \Nas a middle-aged father.
+Dialogue: 0,0:10:04.56,0:10:07.73,Main,Luo Tong,0,0,0,,As men, we're young until the day we die.
+Dialogue: 0,0:10:07.73,0:10:12.14,Main,Luo Tong,0,0,0,,No matter our age or status, we never really \Nneed a reason to fall in love with someone.
+Dialogue: 0,0:10:16.16,0:10:19.14,Main,Luo Tong,0,0,0,,But first, are you single right now?
+Dialogue: 0,0:10:20.59,0:10:23.32,Main,Luo Tong,0,0,0,,Good. Then there's only \None question remaining.
+Dialogue: 0,0:10:23.90,0:10:26.21,Main,Luo Tong,0,0,0,,Do you truly love her from \Nthe bottom of your heart?
+Dialogue: 0,0:10:28.23,0:10:30.45,Italics,Ghostblade,0,0,0,,I'm her dad. Of course I...
+Dialogue: 0,0:10:31.02,0:10:34.96,Main,Loli,0,0,0,,You guys are in for a treat! \NNuonuo's cooking is excellent!
+Dialogue: 0,0:10:33.73,0:10:36.29,Main - Top,Little Johnny,0,0,0,,Wow! I'll be your sous-chef!
+Dialogue: 0,0:10:37.01,0:10:38.85,Main,Wang Nuonuo,0,0,0,,Thanks, great hero.
+Dialogue: 0,0:10:39.37,0:10:43.11,Italics,Ghostblade,0,0,0,,You are the person I love the most.
+Dialogue: 0,0:10:44.37,0:10:45.41,Main,Luo Tong,0,0,0,,All right!
+Dialogue: 0,0:10:46.19,0:10:50.03,Main,Luo Tong,0,0,0,,Since she's also single, you should \Nstop beating around the bush.
+Dialogue: 0,0:10:50.03,0:10:52.68,Main,Luo Tong,0,0,0,,Just be direct and confess to her.
+Dialogue: 0,0:10:52.68,0:10:54.57,Main,Luo Tong,0,0,0,,I will create opportunities for you.
+Dialogue: 0,0:10:54.57,0:10:56.85,Main,Luo Tong,0,0,0,,But I'll also tell you this upfront—
+Dialogue: 0,0:10:56.85,0:11:00.31,Main,Luo Tong,0,0,0,,if Nuonuo rejects you, \Nthen you shouldn't force things either.
+Dialogue: 0,0:11:01.10,0:11:03.99,Main,Luo Tong,0,0,0,,You mustn't continue to \Nstalk and harass her.
+Dialogue: 0,0:11:05.39,0:11:06.48,Main,Luo Tong,0,0,0,,Is that clear?
+Dialogue: 0,0:11:17.40,0:11:20.41,Italics,Da Xiong,0,0,0,,Why did I get assigned to this table...?
+Dialogue: 0,0:11:28.61,0:11:31.47,Main,Luo Tong,0,0,0,,So, before we have dinner, \Nplease let me say a few things.
+Dialogue: 0,0:11:31.74,0:11:37.07,Main,Luo Tong,0,0,0,,First, let us thank and welcome the two \Nheroes who are here to escort us—
+Dialogue: 0,0:11:37.07,0:11:38.67,Main,Luo Tong,0,0,0,,Little Johnny and Ghostblade.
+Dialogue: 0,0:11:40.55,0:11:43.81,Main,Luo Tong,0,0,0,,Especially Ghostblade, \Nwho volunteered for this mission.
+Dialogue: 0,0:11:43.81,0:11:46.35,Main,Luo Tong,0,0,0,,As one of the Commission's top five heroes,
+Dialogue: 0,0:11:46.35,0:11:49.53,Main,Luo Tong,0,0,0,,he is an exceptional, kind, \Nand passionate hero.
+Dialogue: 0,0:11:53.88,0:11:56.59,Main,Loli,0,0,0,,Enough about that. Can we chat while eating?
+Dialogue: 0,0:11:56.59,0:11:58.00,Main,Loli,0,0,0,,It'll be cold by the time you're done.
+Dialogue: 0,0:11:58.00,0:12:00.37,Main,Little Johnny,0,0,0,,Agreed! We can't let Nuonuo's \Ncooking go to waste!
+Dialogue: 0,0:12:01.00,0:12:03.29,Main,Luo Tong,0,0,0,,Eh, fine. Let's eat.
+Dialogue: 0,0:12:04.41,0:12:05.71,Main,Da Xiong,0,0,0,,Here. Eat more.
+Dialogue: 0,0:12:06.27,0:12:08.22,Main,Loli,0,0,0,,I got it, Da Xiong.
+Dialogue: 0,0:12:06.27,0:12:08.22,Main,Little Johnny,0,0,0,,Mmm, this is delicious!
+Dialogue: 0,0:12:10.81,0:12:12.80,Main,Little Johnny,0,0,0,,Nuonuo, you're too good at this!
+Dialogue: 0,0:12:11.97,0:12:14.52,Main,Wang Nuonuo,0,0,0,,Professor Luo, did you catch a cold?
+Dialogue: 0,0:12:14.52,0:12:16.19,Main,Wang Nuonuo,0,0,0,,You seem to be coughing a lot today.
+Dialogue: 0,0:12:16.19,0:12:18.15,Main,Luo Tong,0,0,0,,Oh, I'm fine.
+Dialogue: 0,0:12:18.91,0:12:20.74,Main,Luo Tong,0,0,0,,Ghostblade, don't just sit there.
+Dialogue: 0,0:12:20.74,0:12:22.73,Main,Luo Tong,0,0,0,,Help serve some food.
+Dialogue: 0,0:12:37.51,0:12:39.00,Main,Luo Tong,0,0,0,,What I meant was to serve some to—
+Dialogue: 0,0:12:39.00,0:12:41.41,Main,Loli,0,0,0,,Stop sticking your nose into \Nother people's business.
+Dialogue: 0,0:12:41.41,0:12:45.20,Main,Loli,0,0,0,,You're trying to stick your nose into \Neverything but you keep missing the point.
+Dialogue: 0,0:12:47.93,0:12:49.98,Main,Da Xiong,0,0,0,,Okay, everyone, please eat.
+Dialogue: 0,0:12:50.83,0:12:52.09,Main,Loli,0,0,0,,You're so meddlesome,
+Dialogue: 0,0:12:52.09,0:12:55.30,Main,Loli,0,0,0,,but even Da Xiong knows what \Nfood I like better than you do.
+Dialogue: 0,0:12:55.64,0:12:58.17,Main,Luo Tong,0,0,0,,All that means is that I haven't \Nbeen minding your business enough.
+Dialogue: 0,0:12:58.17,0:13:00.56,Main,Luo Tong,0,0,0,,That's why you've grown to \Nbe so difficult to manage!
+Dialogue: 0,0:13:03.46,0:13:06.64,Main,Little Johnny,0,0,0,,Children need guidance from a young age.
+Dialogue: 0,0:13:06.64,0:13:09.74,Main,Little Johnny,0,0,0,,Just parenting them once \Nin a while doesn't work. Right, son?
+Dialogue: 0,0:13:16.12,0:13:19.60,Main,Loli,0,0,0,,Listen to that. Even Little Johnny has \Nmore parenting experience than you!
+Dialogue: 0,0:13:19.60,0:13:23.00,Main,Luo Tong,0,0,0,,It's true that I didn't spend \Nenough time with you, but I—
+Dialogue: 0,0:13:21.93,0:13:24.96,Main - Top,Wang Nuonuo,0,0,0,,At least you still have such a \Ngreat father in Professor Luo.
+Dialogue: 0,0:13:25.31,0:13:29.46,Main,Wang Nuonuo,0,0,0,,My dad died early, so I never even \Nhad the chance to argue with him.
+Dialogue: 0,0:13:30.38,0:13:32.99,Main,Wang Nuonuo,0,0,0,,It was my mom who raised me.
+Dialogue: 0,0:13:32.99,0:13:37.97,Main,Wang Nuonuo,0,0,0,,She told me that he wasn't a competent \Nfather and didn't deserve my understanding.
+Dialogue: 0,0:13:38.63,0:13:41.33,Main,Wang Nuonuo,0,0,0,,Yet, I'd catch myself wondering \Nabout all kinds of things.
+Dialogue: 0,0:13:41.33,0:13:44.89,Main,Wang Nuonuo,0,0,0,,Wondering what his name is, \Nwondering what he looks like.
+Dialogue: 0,0:13:44.89,0:13:48.57,Main,Wang Nuonuo,0,0,0,,Wondering if he'd stand up for me \Nand protect me if someone hurt me.
+Dialogue: 0,0:13:49.14,0:13:52.44,Main,Wang Nuonuo,0,0,0,,Wondering if he'd comfort me in \Nmoments of heartbreak and sorrow.
+Dialogue: 0,0:13:56.01,0:13:59.04,Main,Little Johnny,0,0,0,,Thank you, Ghostblade!
+Dialogue: 0,0:14:00.17,0:14:02.10,Main,Little Johnny,0,0,0,,Nuonuo, don't talk anymore.
+Dialogue: 0,0:14:02.75,0:14:05.02,Main,Little Johnny,0,0,0,,You're fortunate compared to me.
+Dialogue: 0,0:14:05.02,0:14:08.08,Main,Little Johnny,0,0,0,,At least your mom is still \Nby your side. As for me...
+Dialogue: 0,0:14:08.08,0:14:10.15,Main,Little Johnny,0,0,0,,both my parents are dead!
+Dialogue: 0,0:14:10.66,0:14:14.13,Main,Little Johnny,0,0,0,,And they left me while I was still a child...
+Dialogue: 0,0:14:14.13,0:14:18.04,Main,Little Johnny,0,0,0,,I'd rather have never experienced the \Nwonderful times I had with them...
+Dialogue: 0,0:14:19.05,0:14:23.55,Main,Little Johnny,0,0,0,,It would have been better than experiencing \Nhappiness just to have it torn away from me!
+Dialogue: 0,0:14:28.81,0:14:29.86,Main,Da Xiong,0,0,0,,Eh?
+Dialogue: 0,0:14:31.01,0:14:36.15,Main,Da Xiong,0,0,0,,Both my parents are still here. \NWhy do I feel like crying, too?!
+Dialogue: 0,0:14:40.93,0:14:42.23,Main,Little Johnny,0,0,0,,We must...
+Dialogue: 0,0:14:42.23,0:14:46.21,Main,Little Johnny,0,0,0,,We must cherish the good \Nfortune we have right now!
+Dialogue: 0,0:14:49.30,0:14:52.31,Main,One dude,0,0,0,,Who's more unfortunate than me?
+Dialogue: 0,0:14:58.38,0:14:59.69,Main,Little Johnny,0,0,0,,Big Johnny!
+Dialogue: 0,0:14:59.69,0:15:02.77,Main,Luo Tong,0,0,0,,I wish I had more time \Nto spend with you, too.
+Dialogue: 0,0:15:02.77,0:15:05.91,Main,Luo Tong,0,0,0,,But the future of so many people \Nrelies on this research!
+Dialogue: 0,0:15:05.91,0:15:07.89,Main,Luo Tong,0,0,0,,I can't just leave it behind! I can't!
+Dialogue: 0,0:15:07.89,0:15:10.36,Main,Loli,0,0,0,,I envy you! You get to be yourself!
+Dialogue: 0,0:15:10.36,0:15:14.00,Main,Loli,0,0,0,,You became a hero at such a young age!
+Dialogue: 0,0:15:14.00,0:15:16.28,Main,Little Johnny,0,0,0,,It's not what you think!
+Dialogue: 0,0:15:16.28,0:15:19.35,Main,Little Johnny,0,0,0,,I have my own difficult reasons, too!
+Dialogue: 0,0:15:20.01,0:15:23.70,Italics,Ghostblade,0,0,0,,Something's not right. \NEven I'm becoming affected by this.
+Dialogue: 0,0:15:27.02,0:15:30.95,Main,Luo Tong,0,0,0,,I don't want to, either! I don't want to!
+Dialogue: 0,0:15:48.88,0:15:51.52,Main,Wang Nuonuo,0,0,0,,Dad... Don't leave...
+Dialogue: 0,0:16:20.67,0:16:23.63,Main,DJ Shindig,0,0,0,,You discovered me after all.
+Dialogue: 0,0:16:24.06,0:16:26.70,Main,DJ Shindig,0,0,0,,As expected of a top five hero.
+Dialogue: 0,0:16:26.70,0:16:30.22,Main,DJ Shindig,0,0,0,,I knew you weren't gonna \Nbe easy to deal with.
+Dialogue: 0,0:16:30.22,0:16:32.37,Main,DJ Shindig,0,0,0,,But don't you get carried away.
+Dialogue: 0,0:16:32.37,0:16:36.84,Main,DJ Shindig,0,0,0,,Climbing onto the pedestal \Ntakes thousands of tries,
+Dialogue: 0,0:16:36.84,0:16:41.28,Main,DJ Shindig,0,0,0,,but falling from it takes \Nonly one stray thought.
+Dialogue: 0,0:16:42.69,0:16:46.16,Main - Top,DJ Shindig,0,0,0,,Of course, I'm talking about myself here...
+Dialogue: 0,0:16:46.16,0:16:50.37,Main - Top,DJ Shindig,0,0,0,,I was once the Commission's greatest hero!
+Dialogue: 0,0:16:44.95,0:16:46.16,Italics,Ghostblade,0,0,0,,DJ Shindig?
+Dialogue: 0,0:16:46.94,0:16:50.37,Italics,Ghostblade,0,0,0,,How did he become like this? \NIs it because of...?
+Dialogue: 0,0:16:52.87,0:16:57.21,Main,DJ Shindig,0,0,0,,But I no longer need anyone's trust.
+Dialogue: 0,0:16:57.21,0:17:00.55,Main,DJ Shindig,0,0,0,,As it turns out, the power granted\N by Fear is far stronger.
+Dialogue: 0,0:17:01.02,0:17:05.83,Main,DJ Shindig,0,0,0,,And sadness is far more contagious than joy!
+Dialogue: 0,0:17:09.93,0:17:11.27,Main,Wang Nuonuo,0,0,0,,Dad...
+Dialogue: 0,0:17:13.09,0:17:15.52,Italics,Ghostblade,0,0,0,,Nuonuo, you're right.
+Dialogue: 0,0:17:15.97,0:17:18.69,Italics,Ghostblade,0,0,0,,If anyone dares to hurt you...
+Dialogue: 0,0:17:18.69,0:17:23.09,Main,DJ Shindig,0,0,0,,You don't even have a weapon on you! \NYou must have a death wish!
+Dialogue: 0,0:17:23.09,0:17:25.45,Italics,Ghostblade,0,0,0,,Only death awaits them.
+Dialogue: 0,0:17:26.01,0:17:28.20,Main,DJ Shindig,0,0,0,,You're gonna use a dinner knife?
+Dialogue: 0,0:19:18.15,0:19:21.77,Main,DJ Shindig,0,0,0,,Wait, wait, wait! I'm sorry! \NI'm just being used!
+Dialogue: 0,0:19:21.77,0:19:25.23,Main,DJ Shindig,0,0,0,,They forced me to do this! Let me go!
+Dialogue: 0,0:19:25.67,0:19:31.77,Main,DJ Shindig,0,0,0,,I used to be rank 1... Rank 1... Rank 1...
+Dialogue: 0,0:19:33.46,0:19:35.33,Main,DJ Shindig,0,0,0,,Rank 1...
+Dialogue: 0,0:19:35.33,0:19:38.49,Main,DJ Shindig,0,0,0,,Rank 1!
+Dialogue: 0,0:20:09.90,0:20:12.49,Main,Loli,0,0,0,,I... What happened to me?
+Dialogue: 0,0:20:18.31,0:20:19.35,Main,Wang Nuonuo,0,0,0,,This is...?
+Dialogue: 0,0:20:30.46,0:20:34.70,Italics,Ghostblade,0,0,0,,March 17th. I discovered that \NNuonuo likes white grace flowers.
+Dialogue: 0,0:20:34.70,0:20:38.77,Italics,Ghostblade,0,0,0,,Back then, the first bouquet I gave her \Nmother was of white grace flowers, too.
+Dialogue: 0,0:20:38.77,0:20:40.60,Italics,Ghostblade,0,0,0,,The reason being,
+Dialogue: 0,0:20:40.60,0:20:44.72,Italics,Ghostblade,0,0,0,,every blooming season, the fragrance \Nof white graces lasted the longest.
+Dialogue: 0,0:20:44.72,0:20:49.19,Italics,Ghostblade,0,0,0,,I had hoped that the fragrance would be with \Nher even when I couldn't be by her side.
+Dialogue: 0,0:20:49.97,0:20:53.61,Italics,Ghostblade,0,0,0,,May 21st. Today was the first time \NI listened to Lucky Cyan's music.
+Dialogue: 0,0:20:53.97,0:20:56.19,Italics,Ghostblade,0,0,0,,I never used to listen to music.
+Dialogue: 0,0:20:56.19,0:21:00.07,Italics,Ghostblade,0,0,0,,Because even if I did, it's not \Nlike I could sing or hum along.
+Dialogue: 0,0:21:01.27,0:21:03.64,Italics,Ghostblade,0,0,0,,But now I love listening to music.
+Dialogue: 0,0:21:05.24,0:21:06.62,Italics,Ghostblade,0,0,0,,Because now,
+Dialogue: 0,0:21:07.96,0:21:11.91,Italics,Ghostblade,0,0,0,,every time I listen, it feels like I'm \Ngetting another step closer to my daughter.
+Dialogue: 0,0:21:12.48,0:21:17.17,Italics,Ghostblade,0,0,0,,June 18th. Apparently Nuonuo also \Ndoesn't like squid, just like me.
+Dialogue: 0,0:21:17.86,0:21:22.07,Italics,Ghostblade,0,0,0,,A slimy touch and a chewy texture.
+Dialogue: 0,0:21:22.79,0:21:24.24,Italics,Ghostblade,0,0,0,,It tastes terrible.
+Dialogue: 0,0:21:35.99,0:21:38.00,Main,Loli,0,0,0,,Nuonuo, are you all right?
+Dialogue: 0,0:21:42.62,0:21:46.16,Sign_Basic,phone,0,0,0,,{\fs10\shad0\b1\frx42\fry342\pos(296,176)\frz74.27\3c&H4Afive643&\fax-.1}Incoming call\Nfrom Queen
+Dialogue: 0,0:21:46.69,0:21:47.73,Main,Cyan,0,0,0,,Hello?
+Dialogue: 0,0:21:48.08,0:21:49.73,Main,Cyan,0,0,0,,How is your recovery coming along?
+Dialogue: 0,0:21:51.25,0:21:55.03,Main,Cyan,0,0,0,,Vacation? Of course! \NLet's invite Little Johnny, too!
+Dialogue: 0,0:21:55.87,0:21:58.59,Main,Cyan,0,0,0,,Oh, he's on a secret mission?
+Dialogue: 0,0:22:00.17,0:22:03.61,Main,Loli,0,0,0,,Eh? Where's Little Johnny? \NI haven't seen him at all.
+Dialogue: 0,0:22:04.44,0:22:07.06,Main,Cyan,0,0,0,,Okay, then we'll go together.\N Just the two of us.
+Dialogue: 0,0:22:07.58,0:22:08.90,Main,Cyan,0,0,0,,Have you decided where to go yet?
+
+ 
